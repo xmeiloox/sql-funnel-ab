@@ -1,0 +1,317 @@
+{
+ "note": "Sample data for a made-up product. Built by funnel_ab.py export.",
+ "srm_alpha": 0.001,
+ "plans": [
+  {
+   "name": "pricing_page_v2",
+   "question": "Does the new pricing page get more signups to pay?",
+   "metric_event": "paid",
+   "baseline": 0.08,
+   "mde": 0.025,
+   "alpha": 0.05,
+   "power": 0.8,
+   "split_b": 0.5,
+   "start": 1,
+   "planned_end": 84
+  },
+  {
+   "name": "onboarding_checklist",
+   "question": "Does a setup checklist get more signups to activate?",
+   "metric_event": "activated",
+   "baseline": 0.52,
+   "mde": 0.05,
+   "alpha": 0.05,
+   "power": 0.8,
+   "split_b": 0.5,
+   "start": 1,
+   "planned_end": 56
+  },
+  {
+   "name": "trial_length_21d",
+   "question": "Does a 21 day trial get more activated users to start a trial?",
+   "metric_event": "trial_started",
+   "baseline": 0.22,
+   "mde": 0.04,
+   "alpha": 0.05,
+   "power": 0.8,
+   "split_b": 0.5,
+   "start": 29,
+   "planned_end": 84
+  },
+  {
+   "name": "signup_copy_b",
+   "question": "Does shorter signup copy get more signups to activate?",
+   "metric_event": "activated",
+   "baseline": 0.52,
+   "mde": 0.05,
+   "alpha": 0.05,
+   "power": 0.8,
+   "split_b": 0.5,
+   "start": 1,
+   "planned_end": 56
+  },
+  {
+   "name": "welcome_email_nudge",
+   "question": "Does a day 2 email get more signups to start a trial?",
+   "metric_event": "trial_started",
+   "baseline": 0.22,
+   "mde": 0.04,
+   "alpha": 0.05,
+   "power": 0.8,
+   "split_b": 0.5,
+   "start": 1,
+   "planned_end": 84
+  }
+ ],
+ "arms": {
+  "onboarding_checklist": {
+   "last_assigned": 56,
+   "n_a": 1810,
+   "x_a": 988,
+   "n_b": 1798,
+   "x_b": 980
+  },
+  "pricing_page_v2": {
+   "last_assigned": 84,
+   "n_a": 3006,
+   "x_a": 265,
+   "n_b": 3044,
+   "x_b": 337
+  },
+  "signup_copy_b": {
+   "last_assigned": 14,
+   "n_a": 493,
+   "x_a": 277,
+   "n_b": 495,
+   "x_b": 306
+  },
+  "trial_length_21d": {
+   "last_assigned": 84,
+   "n_a": 2287,
+   "x_a": 470,
+   "n_b": 1827,
+   "x_b": 375
+  },
+  "welcome_email_nudge": {
+   "last_assigned": 84,
+   "n_a": 357,
+   "x_a": 78,
+   "n_b": 365,
+   "x_b": 91
+  }
+ },
+ "funnel_by_week": [
+  {
+   "week": "week 1",
+   "signups": 497,
+   "activated": 296,
+   "trial": 133,
+   "paid": 63,
+   "paid_pct": 12.7
+  },
+  {
+   "week": "week 2",
+   "signups": 491,
+   "activated": 287,
+   "trial": 127,
+   "paid": 59,
+   "paid_pct": 12.0
+  },
+  {
+   "week": "week 3",
+   "signups": 503,
+   "activated": 252,
+   "trial": 101,
+   "paid": 50,
+   "paid_pct": 9.9
+  },
+  {
+   "week": "week 4",
+   "signups": 445,
+   "activated": 226,
+   "trial": 79,
+   "paid": 42,
+   "paid_pct": 9.4
+  },
+  {
+   "week": "week 5",
+   "signups": 531,
+   "activated": 282,
+   "trial": 111,
+   "paid": 43,
+   "paid_pct": 8.1
+  },
+  {
+   "week": "week 6",
+   "signups": 510,
+   "activated": 280,
+   "trial": 107,
+   "paid": 52,
+   "paid_pct": 10.2
+  },
+  {
+   "week": "week 7",
+   "signups": 522,
+   "activated": 269,
+   "trial": 104,
+   "paid": 46,
+   "paid_pct": 8.8
+  },
+  {
+   "week": "week 8",
+   "signups": 537,
+   "activated": 311,
+   "trial": 114,
+   "paid": 59,
+   "paid_pct": 11.0
+  },
+  {
+   "week": "week 9",
+   "signups": 472,
+   "activated": 247,
+   "trial": 105,
+   "paid": 48,
+   "paid_pct": 10.2
+  },
+  {
+   "week": "week 10",
+   "signups": 524,
+   "activated": 270,
+   "trial": 99,
+   "paid": 46,
+   "paid_pct": 8.8
+  },
+  {
+   "week": "week 11",
+   "signups": 500,
+   "activated": 256,
+   "trial": 103,
+   "paid": 46,
+   "paid_pct": 9.2
+  },
+  {
+   "week": "week 12",
+   "signups": 518,
+   "activated": 258,
+   "trial": 102,
+   "paid": 48,
+   "paid_pct": 9.3
+  }
+ ],
+ "funnel_by_segment": [
+  {
+   "segment": "referral",
+   "signups": 1171,
+   "activate_pct": 62.9,
+   "trial_of_active_pct": 38.7,
+   "paid_of_trial_pct": 47.7,
+   "paid_pct": 11.6
+  },
+  {
+   "segment": "search",
+   "signups": 2463,
+   "activate_pct": 54.1,
+   "trial_of_active_pct": 40.6,
+   "paid_of_trial_pct": 47.5,
+   "paid_pct": 10.4
+  },
+  {
+   "segment": "partner",
+   "signups": 895,
+   "activate_pct": 52.6,
+   "trial_of_active_pct": 39.9,
+   "paid_of_trial_pct": 41.5,
+   "paid_pct": 8.7
+  },
+  {
+   "segment": "paid_social",
+   "signups": 1521,
+   "activate_pct": 45.7,
+   "trial_of_active_pct": 39.0,
+   "paid_of_trial_pct": 48.3,
+   "paid_pct": 8.6
+  }
+ ],
+ "readouts": [
+  {
+   "experiment": "pricing_page_v2",
+   "verdict": "SHIP",
+   "why": "B beats A by +2.3 points, p = 0.003, at full sample size.",
+   "need_per_arm": 2105,
+   "have_per_arm": 3006,
+   "power": 0.917489,
+   "srm_p": 0.6251627532800603,
+   "rate_a": 0.088157,
+   "rate_b": 0.11071,
+   "diff": 0.022553,
+   "ci_low": 0.007487,
+   "ci_high": 0.037618,
+   "relative_lift": 0.255823,
+   "p_value": 0.003389
+  },
+  {
+   "experiment": "onboarding_checklist",
+   "verdict": "NO WINNER",
+   "why": "Full sample size and no clear difference (p = 0.96). If there is a lift, it is likely smaller than the +5.0 points the test was sized for.",
+   "need_per_arm": 1554,
+   "have_per_arm": 1798,
+   "power": 0.854147,
+   "srm_p": 0.8416541200669474,
+   "rate_a": 0.545856,
+   "rate_b": 0.54505,
+   "diff": -0.000806,
+   "ci_low": -0.033301,
+   "ci_high": 0.031689,
+   "relative_lift": -0.001477,
+   "p_value": 0.961212
+  },
+  {
+   "experiment": "trial_length_21d",
+   "verdict": "BLOCK",
+   "why": "Sample ratio mismatch: planned 50%/50%, got 2,287/1,827 (p = 7.4e-13). Fix assignment before reading any result.",
+   "need_per_arm": 1786,
+   "have_per_arm": 1827,
+   "power": 0.808913,
+   "srm_p": 7.40401843439382e-13,
+   "rate_a": 0.205509,
+   "rate_b": 0.205255,
+   "diff": -0.000255,
+   "ci_low": -0.025099,
+   "ci_high": 0.024589,
+   "relative_lift": -0.00124,
+   "p_value": 0.983958
+  },
+  {
+   "experiment": "signup_copy_b",
+   "verdict": "BLOCK",
+   "why": "Stopped on day 14, planned to run to day 56, with 493 of 1,554 users per arm. An early stop after looking at results inflates false wins. Restart and run the plan.",
+   "need_per_arm": 1554,
+   "have_per_arm": 493,
+   "power": 0.3514,
+   "srm_p": 0.9492659750540962,
+   "rate_a": 0.561866,
+   "rate_b": 0.618182,
+   "diff": 0.056316,
+   "ci_low": -0.004921,
+   "ci_high": 0.117552,
+   "relative_lift": 0.10023,
+   "p_value": 0.071926
+  },
+  {
+   "experiment": "welcome_email_nudge",
+   "verdict": "UNSURE",
+   "why": "Underpowered: 357 of 1,786 users per arm, so only a 24% chance of seeing the planned lift of +4.0 points. Do not call a winner.",
+   "need_per_arm": 1786,
+   "have_per_arm": 357,
+   "power": 0.239698,
+   "srm_p": 0.7659099028050094,
+   "rate_a": 0.218487,
+   "rate_b": 0.249315,
+   "diff": 0.030828,
+   "ci_low": -0.030874,
+   "ci_high": 0.092529,
+   "relative_lift": 0.141096,
+   "p_value": 0.328024
+  }
+ ]
+}

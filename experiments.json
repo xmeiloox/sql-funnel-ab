@@ -1,0 +1,66 @@
+{
+  "_note": "Sample plans for a made-up product called Tallyfern (a team budgeting app). Each plan is written before the test starts. Start and planned end are day numbers: day 1 is the first day of the sample data.",
+  "srm_alpha": 0.001,
+  "experiments": [
+    {
+      "name": "pricing_page_v2",
+      "question": "Does the new pricing page get more signups to pay?",
+      "metric_event": "paid",
+      "baseline": 0.08,
+      "mde": 0.025,
+      "alpha": 0.05,
+      "power": 0.8,
+      "split_b": 0.5,
+      "start": 1,
+      "planned_end": 84
+    },
+    {
+      "name": "onboarding_checklist",
+      "question": "Does a setup checklist get more signups to activate?",
+      "metric_event": "activated",
+      "baseline": 0.52,
+      "mde": 0.05,
+      "alpha": 0.05,
+      "power": 0.8,
+      "split_b": 0.5,
+      "start": 1,
+      "planned_end": 56
+    },
+    {
+      "name": "trial_length_21d",
+      "question": "Does a 21 day trial get more activated users to start a trial?",
+      "metric_event": "trial_started",
+      "baseline": 0.22,
+      "mde": 0.04,
+      "alpha": 0.05,
+      "power": 0.8,
+      "split_b": 0.5,
+      "start": 29,
+      "planned_end": 84
+    },
+    {
+      "name": "signup_copy_b",
+      "question": "Does shorter signup copy get more signups to activate?",
+      "metric_event": "activated",
+      "baseline": 0.52,
+      "mde": 0.05,
+      "alpha": 0.05,
+      "power": 0.8,
+      "split_b": 0.5,
+      "start": 1,
+      "planned_end": 56
+    },
+    {
+      "name": "welcome_email_nudge",
+      "question": "Does a day 2 email get more signups to start a trial?",
+      "metric_event": "trial_started",
+      "baseline": 0.22,
+      "mde": 0.04,
+      "alpha": 0.05,
+      "power": 0.8,
+      "split_b": 0.5,
+      "start": 1,
+      "planned_end": 84
+    }
+  ]
+}
